@@ -705,7 +705,7 @@
  }
 
  footer {
-     background: #071e32;
+     background: #000000;
      color: #c3d0da;
      padding: 40px 0 20px
  }
@@ -718,8 +718,7 @@
  }
 
  .footerbrand img {
-     width: 45px;
-     height: 45px
+     width: 100px;
  }
 
  .footerbrand .brandtext b {
